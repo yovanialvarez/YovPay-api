@@ -1,0 +1,6 @@
+@YovPay.Api_HostAddress = http://localhost:5020
+
+GET {{YovPay.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

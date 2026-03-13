@@ -1,0 +1,11 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "dotnet add": true,
+        "dotnet ef": true,
+        "/^dotnet tool install --global dotnet-ef$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "dotnet build": true
+    }
+}
