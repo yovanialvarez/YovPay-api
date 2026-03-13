@@ -1,2 +1,0 @@
-# YovPay
-Simulacion de pagos
